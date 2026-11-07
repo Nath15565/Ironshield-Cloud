@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Windows Defender" />
+    <EventID>5007</EventID>
+    <TimeCreated SystemTime="2026-07-01T12:06:00.0000000Z" />
+    <EventRecordID>7007</EventRecordID>
+    <Channel>Microsoft-Windows-Windows Defender/Operational</Channel>
+    <Computer>LAB-ENDPOINT.example.invalid</Computer>
+  </System>
+  <EventData>
+    <Data Name="Product Name">Microsoft Defender Antivirus</Data>
+    <Data Name="Product Version">4.18.26060.1</Data>
+    <Data Name="Old Value">HKLM\SOFTWARE\Microsoft\Windows Defender\PUAProtection = 0x0</Data>
+    <Data Name="New Value">HKLM\SOFTWARE\Microsoft\Windows Defender\PUAProtection = 0x1</Data>
+  </EventData>
+</Event>

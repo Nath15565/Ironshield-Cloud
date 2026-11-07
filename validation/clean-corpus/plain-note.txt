@@ -1,0 +1,2 @@
+This is a known-clean text sample for IronShield scanner validation.
+It contains ordinary prose and no executable script content.

@@ -1,0 +1,5 @@
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://portal.example.test/software/catalog?session=fixture-only
+HostUrl=https://downloads.example.test/tools/utility.zip?signature=fixture-only#download
+LastWriterPackageFamilyName=ExampleBrowser_12345abc

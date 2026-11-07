@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Windows Defender" />
+    <EventID>1122</EventID>
+    <TimeCreated SystemTime="2026-07-01T12:01:00.0000000Z" />
+    <EventRecordID>7002</EventRecordID>
+    <Channel>Microsoft-Windows-Windows Defender/Operational</Channel>
+    <Computer>LAB-ENDPOINT.example.invalid</Computer>
+  </System>
+  <EventData>
+    <Data Name="Product Name">Microsoft Defender Antivirus</Data>
+    <Data Name="Product Version">4.18.26060.1</Data>
+    <Data Name="Unused"></Data>
+    <Data Name="ID">d4f940ab-401b-4efc-aadc-ad5f3c50688a</Data>
+    <Data Name="Detection Time">2026-07-01T12:01:00Z</Data>
+    <Data Name="User">LAB\Analyst</Data>
+    <Data Name="Path">C:\Windows\System32\cmd.exe</Data>
+    <Data Name="Process Name">C:\Program Files\Contoso Office\WINWORD.EXE</Data>
+    <Data Name="Security intelligence Version">1.1.26060.1</Data>
+    <Data Name="Engine Version">1.1.26060.1</Data>
+    <Data Name="RuleType">2</Data>
+    <Data Name="Target Commandline">cmd.exe /c echo fixture-only</Data>
+    <Data Name="Parent Commandline">WINWORD.EXE C:\Lab\Documents\sample.docx</Data>
+    <Data Name="Involved File">C:\Lab\Documents\sample.docx</Data>
+    <Data Name="Inhertiance Flags">0</Data>
+  </EventData>
+</Event>

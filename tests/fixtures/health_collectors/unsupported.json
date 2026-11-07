@@ -1,0 +1,29 @@
+{
+  "case": "unsupported",
+  "sources": {
+    "defender_status": {
+      "status": "Unsupported",
+      "detail": "Fixture provider is unsupported."
+    },
+    "defender_preferences": {
+      "status": "Unsupported",
+      "detail": "Fixture provider is unsupported."
+    },
+    "windows_update": {
+      "status": "Unsupported",
+      "detail": "Fixture provider is unsupported."
+    },
+    "pending_restart": {
+      "status": "Unsupported",
+      "detail": "Fixture provider is unsupported."
+    },
+    "bitlocker_os_volume": {
+      "status": "Unsupported",
+      "detail": "Fixture provider is unsupported."
+    },
+    "uac_enable_lua": {
+      "status": "Unsupported",
+      "detail": "Fixture provider is unsupported."
+    }
+  }
+}

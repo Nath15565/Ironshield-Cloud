@@ -1,0 +1,77 @@
+{
+  "schema": "ironshield.usn-fixture.v1",
+  "collected_at": "2026-07-01T12:10:00Z",
+  "checkpoint_before": {
+    "volume": "C:",
+    "journal_id": 987654321,
+    "first_usn": 800,
+    "lowest_valid_usn": 800,
+    "next_usn": 1000,
+    "max_usn": 9223372036854775807,
+    "maximum_size": 33554432,
+    "allocation_delta": 8388608,
+    "created_at": "2026-07-01T12:00:00Z"
+  },
+  "checkpoint_after": {
+    "volume": "C:",
+    "journal_id": 987654321,
+    "first_usn": 800,
+    "lowest_valid_usn": 800,
+    "next_usn": 1600,
+    "max_usn": 9223372036854775807,
+    "maximum_size": 33554432,
+    "allocation_delta": 8388608,
+    "created_at": "2026-07-01T12:10:00Z"
+  },
+  "records": [
+    {
+      "usn": 1050,
+      "timestamp": "2026-07-01T12:02:05Z",
+      "reason_mask": "0x00000100",
+      "file_reference_number": "0x0001000000000042",
+      "parent_file_reference_number": "0x0001000000000010",
+      "file_name": "quarterly-report.docx",
+      "path": "C:\\Lab\\Documents\\quarterly-report.docx",
+      "file_attributes": "0x00000020"
+    },
+    {
+      "usn": 1120,
+      "timestamp": "2026-07-01T12:02:08Z",
+      "reason_mask": "0x00000002",
+      "file_reference_number": "0x0001000000000042",
+      "parent_file_reference_number": "0x0001000000000010",
+      "file_name": "quarterly-report.docx",
+      "path": "C:\\Lab\\Documents\\quarterly-report.docx",
+      "file_attributes": "0x00000020"
+    },
+    {
+      "usn": 1230,
+      "timestamp": "2026-07-01T12:04:00Z",
+      "reason_mask": "0x00001000",
+      "file_reference_number": "0x0001000000000055",
+      "parent_file_reference_number": "0x0001000000000010",
+      "file_name": "draft.tmp"
+    },
+    {
+      "usn": 1290,
+      "timestamp": "2026-07-01T12:04:00Z",
+      "reason_mask": "0x00002000",
+      "file_reference_number": "0x0001000000000055",
+      "parent_file_reference_number": "0x0001000000000010",
+      "file_name": "final-notes.txt",
+      "path": "C:\\Lab\\Documents\\final-notes.txt"
+    },
+    {
+      "usn": 1420,
+      "timestamp": "2026-07-01T12:07:00Z",
+      "reason_mask": "0x00000200",
+      "file_reference_number": "0x0001000000000066",
+      "parent_file_reference_number": "0x0001000000000020",
+      "file_name": "old-sample.exe"
+    }
+  ],
+  "metadata": {
+    "fixture": true,
+    "sanitized": true
+  }
+}

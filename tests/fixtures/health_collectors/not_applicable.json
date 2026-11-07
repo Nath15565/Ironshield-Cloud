@@ -1,0 +1,33 @@
+{
+  "case": "not_applicable",
+  "sources": {
+    "windows_update": {
+      "status": "Collected",
+      "data": {
+        "PendingCount": 0,
+        "RebootRequiredCount": 0,
+        "PendingTitles": []
+      }
+    },
+    "pending_restart": {
+      "status": "Collected",
+      "data": {
+        "PendingRestart": false
+      }
+    },
+    "bitlocker_os_volume": {
+      "status": "Collected",
+      "data": {
+        "Applicable": false
+      }
+    },
+    "uac_enable_lua": {
+      "status": "Collected",
+      "data": {
+        "found": false,
+        "value": null,
+        "value_type": null
+      }
+    }
+  }
+}

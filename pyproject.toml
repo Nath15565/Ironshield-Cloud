@@ -1,0 +1,14 @@
+[project]
+name = "ironshield"
+version = "0.4.0"
+description = "A local Windows security control center with explainable health, evidence, and static malware-risk scanning."
+requires-python = ">=3.11"
+authors = [{ name = "IronShield" }]
+
+[project.scripts]
+ironshield = "ironshield.app:main"
+ironshield-cli = "ironshield.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

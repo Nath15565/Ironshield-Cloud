@@ -1,0 +1,73 @@
+{
+  "case": "disabled",
+  "sources": {
+    "defender_status": {
+      "status": "Collected",
+      "data": {
+        "AntivirusEnabled": false,
+        "RealTimeProtectionEnabled": false,
+        "BehaviorMonitorEnabled": false,
+        "IsTamperProtected": false,
+        "AntivirusSignatureVersion": "1.2.300.0",
+        "AntivirusSignatureAge": 12,
+        "AntivirusSignatureLastUpdated": "2026-07-16T12:00:00Z",
+        "QuickScanAge": 45
+      }
+    },
+    "defender_preferences": {
+      "status": "Collected",
+      "data": {
+        "MAPSReporting": 0,
+        "DisableBlockAtFirstSeen": true,
+        "SubmitSamplesConsent": 0,
+        "EnableControlledFolderAccess": 0,
+        "ExclusionPath": [],
+        "ExclusionExtension": [],
+        "ExclusionProcess": []
+      }
+    },
+    "windows_update": {
+      "status": "Collected",
+      "data": {
+        "PendingCount": 24,
+        "RebootRequiredCount": 3,
+        "PendingTitles": [
+          "Fixture cumulative update"
+        ],
+        "LastSuccessfulUpdateId": "KB5000000",
+        "LastSuccessfulUpdateTitle": "Older fixture update",
+        "LastSuccessfulUpdateTime": "2026-05-01T00:00:00Z"
+      }
+    },
+    "pending_restart": {
+      "status": "Collected",
+      "data": {
+        "PendingRestart": true,
+        "ComponentBasedServicing": true,
+        "WindowsUpdate": true,
+        "PendingFileRename": false,
+        "UpdateExeVolatile": false
+      }
+    },
+    "bitlocker_os_volume": {
+      "status": "Collected",
+      "data": {
+        "Applicable": true,
+        "MountPoint": "C:",
+        "VolumeType": "OperatingSystem",
+        "VolumeStatus": "FullyDecrypted",
+        "ProtectionStatus": "Off",
+        "EncryptionPercentage": 0,
+        "EncryptionMethod": "None"
+      }
+    },
+    "uac_enable_lua": {
+      "status": "Collected",
+      "data": {
+        "found": true,
+        "value": 0,
+        "value_type": 4
+      }
+    }
+  }
+}

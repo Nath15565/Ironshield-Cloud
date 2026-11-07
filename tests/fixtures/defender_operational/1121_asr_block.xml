@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Windows Defender" />
+    <EventID>1121</EventID>
+    <TimeCreated SystemTime="2026-07-01T12:00:00.0000000Z" />
+    <EventRecordID>7001</EventRecordID>
+    <Channel>Microsoft-Windows-Windows Defender/Operational</Channel>
+    <Computer>LAB-ENDPOINT.example.invalid</Computer>
+  </System>
+  <EventData>
+    <Data Name="Product Name">Microsoft Defender Antivirus</Data>
+    <Data Name="Product Version">4.18.26060.1</Data>
+    <Data Name="Unused"></Data>
+    <Data Name="ID">5beb7efe-fd9a-4556-801d-275e5ffc04cc</Data>
+    <Data Name="Detection Time">2026-07-01T12:00:00Z</Data>
+    <Data Name="User">LAB\Analyst</Data>
+    <Data Name="Path">C:\Lab\Scripts\review.ps1</Data>
+    <Data Name="Process Name">C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Data>
+    <Data Name="Security intelligence Version">1.1.26060.1</Data>
+    <Data Name="Engine Version">1.1.26060.1</Data>
+    <Data Name="RuleType">1</Data>
+    <Data Name="Target Commandline">powershell.exe -File C:\Lab\Scripts\review.ps1</Data>
+    <Data Name="Parent Commandline">C:\Windows\explorer.exe</Data>
+    <Data Name="Involved File">C:\Lab\Scripts\review.ps1</Data>
+    <Data Name="Inhertiance Flags">0</Data>
+  </EventData>
+</Event>

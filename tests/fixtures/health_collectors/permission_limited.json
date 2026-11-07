@@ -1,0 +1,35 @@
+{
+  "case": "permission_limited",
+  "sources": {
+    "defender_status": {
+      "status": "Permission limited",
+      "detail": "Access is denied in the sanitized fixture.",
+      "error_code": 5
+    },
+    "defender_preferences": {
+      "status": "Permission limited",
+      "detail": "Access is denied in the sanitized fixture.",
+      "error_code": 5
+    },
+    "windows_update": {
+      "status": "Permission limited",
+      "detail": "Access is denied in the sanitized fixture.",
+      "error_code": 5
+    },
+    "pending_restart": {
+      "status": "Permission limited",
+      "detail": "Access is denied in the sanitized fixture.",
+      "error_code": 5
+    },
+    "bitlocker_os_volume": {
+      "status": "Permission limited",
+      "detail": "Access is denied in the sanitized fixture.",
+      "error_code": 5
+    },
+    "uac_enable_lua": {
+      "status": "Permission limited",
+      "detail": "Access is denied in the sanitized fixture.",
+      "error_code": 5
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case": "timed_out",
+  "sources": {
+    "defender_status": {
+      "status": "Timeout",
+      "detail": "Sanitized fixture query timed out."
+    },
+    "defender_preferences": {
+      "status": "Timeout",
+      "detail": "Sanitized fixture query timed out."
+    },
+    "windows_update": {
+      "status": "Timeout",
+      "detail": "Sanitized fixture query timed out."
+    },
+    "pending_restart": {
+      "status": "Timeout",
+      "detail": "Sanitized fixture query timed out."
+    },
+    "bitlocker_os_volume": {
+      "status": "Timeout",
+      "detail": "Sanitized fixture query timed out."
+    },
+    "uac_enable_lua": {
+      "status": "Timeout",
+      "detail": "Sanitized fixture query timed out."
+    }
+  }
+}

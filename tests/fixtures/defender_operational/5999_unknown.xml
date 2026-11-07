@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Windows Defender" />
+    <EventID>5999</EventID>
+    <TimeCreated SystemTime="2026-07-01T12:07:00.0000000Z" />
+    <EventRecordID>7099</EventRecordID>
+    <Channel>Microsoft-Windows-Windows Defender/Operational</Channel>
+    <Computer>LAB-ENDPOINT.example.invalid</Computer>
+  </System>
+  <EventData>
+    <Data Name="Fixture">Unknown Defender event IDs are ignored safely.</Data>
+  </EventData>
+</Event>

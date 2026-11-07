@@ -1,0 +1,4 @@
+this is not a ZoneTransfer record
+not-an-assignment
+[OtherSection]
+Ignored=value

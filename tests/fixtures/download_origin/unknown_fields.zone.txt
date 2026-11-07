@@ -1,0 +1,4 @@
+[ZoneTransfer]
+ZoneId=3
+HostUrl=https://downloads.example.test/tools/utility.exe
+VendorPrivateValue=not-retained

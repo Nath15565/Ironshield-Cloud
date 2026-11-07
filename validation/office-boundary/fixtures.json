@@ -1,0 +1,63 @@
+{
+  "profile": "controlled",
+  "cases": [
+    {
+      "id": "large-office-clean",
+      "name": "clean.docm",
+      "label": "benign",
+      "family": "office-size-boundary",
+      "split": "office-boundary",
+      "provenance": "Authored inert OOXML-like ZIP with no external relationship or macro marker; fixture bytes are scanned and never executed.",
+      "expected_reasons": [],
+      "entries": [
+        {"name": "word/filler-a.bin", "text": "A", "repeat": 3145728},
+        {"name": "word/filler-b.bin", "text": "B", "repeat": 3145728},
+        {"name": "word/document.xml", "text": "<document/>"}
+      ]
+    },
+    {
+      "id": "large-office-external-relationship",
+      "name": "external.docm",
+      "label": "suspicious_pattern",
+      "family": "office-size-boundary",
+      "split": "office-boundary",
+      "provenance": "Authored inert OOXML-like ZIP with a synthetic external-template relationship to example.invalid; no target is fetched or executed.",
+      "expected_reasons": ["office_external_relationship"],
+      "entries": [
+        {"name": "word/filler-a.bin", "text": "A", "repeat": 3145728},
+        {"name": "word/filler-b.bin", "text": "B", "repeat": 3145728},
+        {"name": "word/_rels/document.xml.rels", "text": "<Relationships xmlns=\"http://schemas.openxmlformats.org/package/2006/relationships\"><Relationship Id=\"r1\" Type=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships/attachedTemplate\" Target=\"https://example.invalid/template.dotm\" TargetMode=\"External\"/></Relationships>"}
+      ]
+    },
+    {
+      "id": "large-office-macro-marker",
+      "name": "macro.docm",
+      "label": "suspicious_pattern",
+      "family": "office-size-boundary",
+      "split": "office-boundary",
+      "provenance": "Authored inert OOXML-like ZIP with a vbaProject.bin name containing harmless marker text; no macro executes.",
+      "expected_reasons": ["office_macro_container"],
+      "entries": [
+        {"name": "word/filler-a.bin", "text": "A", "repeat": 3145728},
+        {"name": "word/filler-b.bin", "text": "B", "repeat": 3145728},
+        {"name": "word/vbaProject.bin", "text": "synthetic marker"}
+      ]
+    },
+    {
+      "id": "office-extraction-budget",
+      "name": "limited.docm",
+      "label": "inspection_gap",
+      "family": "office-budget",
+      "split": "office-boundary",
+      "provenance": "Authored inert ZIP exceeding a deliberately lowered extraction budget; checks explicit partial-inspection reporting.",
+      "analysis_bytes": 256,
+      "archive_limits": {"max_extracted_size": 1024},
+      "expected_reasons": ["archive_extracted_size_limit"],
+      "expected_inspection": "partial",
+      "entries": [
+        {"name": "word/filler.bin", "text": "A", "repeat": 1025},
+        {"name": "word/document.xml", "text": "<document/>"}
+      ]
+    }
+  ]
+}

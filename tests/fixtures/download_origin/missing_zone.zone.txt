@@ -1,0 +1,3 @@
+[ZoneTransfer]
+HostUrl=https://downloads.example.test/tools/unknown.bin
+ReferrerUrl=https://portal.example.test/downloads

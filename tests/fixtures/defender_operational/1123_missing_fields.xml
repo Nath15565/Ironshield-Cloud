@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Windows Defender" />
+    <EventID>1123</EventID>
+    <EventRecordID>7098</EventRecordID>
+    <Channel>Microsoft-Windows-Windows Defender/Operational</Channel>
+  </System>
+  <EventData />
+</Event>

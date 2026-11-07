@@ -1,0 +1,13 @@
+{
+  "schema": "ironshield.policy.v1",
+  "policy_version": "workplace-pilot-1",
+  "mode": "audit",
+  "remediation_enabled": false,
+  "allowlist_changes_enabled": false,
+  "allowed_scan_roots": [],
+  "max_scan_seconds": 3600,
+  "max_archive_seconds": 12,
+  "detailed_evidence_retention_days": 30,
+  "finding_metadata_retention_days": 90,
+  "redact_sensitive_exports": true
+}

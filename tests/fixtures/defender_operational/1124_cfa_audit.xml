@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Windows Defender" />
+    <EventID>1124</EventID>
+    <TimeCreated SystemTime="2026-07-01T12:03:00.0000000Z" />
+    <EventRecordID>7004</EventRecordID>
+    <Channel>Microsoft-Windows-Windows Defender/Operational</Channel>
+    <Computer>LAB-ENDPOINT.example.invalid</Computer>
+  </System>
+  <EventData>
+    <Data Name="Product Name">Microsoft Defender Antivirus</Data>
+    <Data Name="Product Version">4.18.26060.1</Data>
+    <Data Name="Unused"></Data>
+    <Data Name="ID">cfa-fixture</Data>
+    <Data Name="Detection Time">2026-07-01T12:03:00Z</Data>
+    <Data Name="User">LAB\Analyst</Data>
+    <Data Name="Path">C:\Lab\Documents\approved-backup.zip</Data>
+    <Data Name="Process Name">C:\Program Files\Contoso Backup\backup-tool.exe</Data>
+    <Data Name="Security intelligence Version">1.1.26060.1</Data>
+    <Data Name="Engine Version">1.1.26060.1</Data>
+  </EventData>
+</Event>

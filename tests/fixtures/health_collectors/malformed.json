@@ -1,0 +1,47 @@
+{
+  "case": "malformed",
+  "sources": {
+    "defender_status": {
+      "status": "Collected",
+      "data": {
+        "AntivirusSignatureAge": "not-a-number"
+      }
+    },
+    "defender_preferences": {
+      "status": "Collected",
+      "data": {
+        "EnableControlledFolderAccess": "future-mode",
+        "ExclusionPath": [],
+        "ExclusionExtension": [],
+        "ExclusionProcess": []
+      }
+    },
+    "windows_update": {
+      "status": "Collected",
+      "data": {
+        "PendingCount": "not-a-number"
+      }
+    },
+    "pending_restart": {
+      "status": "Collected",
+      "data": {
+        "PendingRestart": "not-a-boolean"
+      }
+    },
+    "bitlocker_os_volume": {
+      "status": "Collected",
+      "data": {
+        "Applicable": true,
+        "ProtectionStatus": "FutureState"
+      }
+    },
+    "uac_enable_lua": {
+      "status": "Collected",
+      "data": {
+        "found": true,
+        "value": "future-mode",
+        "value_type": 1
+      }
+    }
+  }
+}

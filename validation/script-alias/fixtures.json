@@ -1,0 +1,55 @@
+{
+  "profile": "controlled",
+  "cases": [
+    {
+      "id": "pwsh-e-encoded",
+      "name": "loader.ps1",
+      "label": "suspicious_pattern",
+      "family": "encoded-command-alias",
+      "split": "script-alias",
+      "provenance": "Authored inert command text using the documented pwsh -e alias; decoded text is never executed.",
+      "expected_reasons": ["powershell_encoded_payload"],
+      "text": "pwsh -e SQBuAHYAbwBrAGUALQBFAHgAcAByAGUAcwBzAGkAbwBuACAARABvAHcAbgBsAG8AYQBkAFMAdAByAGkAbgBnACAAaAB0AHQAcABzADoALwAvAGUAeABhAG0AcABsAGUALgBpAG4AdgBhAGwAaQBkAC8AYQA="
+    },
+    {
+      "id": "pwsh-ec-encoded",
+      "name": "loader.cmd",
+      "label": "suspicious_pattern",
+      "family": "encoded-command-alias",
+      "split": "script-alias",
+      "provenance": "Authored inert command text using the documented pwsh -ec alias; decoded text is never executed.",
+      "expected_reasons": ["powershell_encoded_payload"],
+      "text": "pwsh -ec SQBuAHYAbwBrAGUALQBFAHgAcAByAGUAcwBzAGkAbwBuACAARABvAHcAbgBsAG8AYQBkAFMAdAByAGkAbgBnACAAaAB0AHQAcABzADoALwAvAGUAeABhAG0AcABsAGUALgBpAG4AdgBhAGwAaQBkAC8AYQA="
+    },
+    {
+      "id": "other-tool-e-control",
+      "name": "options.txt",
+      "label": "benign",
+      "family": "encoded-command-control",
+      "split": "script-alias",
+      "provenance": "Authored inert option text for a non-PowerShell tool; the same Base64 value must not be interpreted as a pwsh switch.",
+      "expected_reasons": [],
+      "text": "other-tool -e SQBuAHYAbwBrAGUALQBFAHgAcAByAGUAcwBzAGkAbwBuACAARABvAHcAbgBsAG8AYQBkAFMAdAByAGkAbgBnACAAaAB0AHQAcABzADoALwAvAGUAeABhAG0AcABsAGUALgBpAG4AdgBhAGwAaQBkAC8AYQA="
+    },
+    {
+      "id": "pwsh-execution-policy-control",
+      "name": "admin.ps1",
+      "label": "benign",
+      "family": "encoded-command-control",
+      "split": "script-alias",
+      "provenance": "Authored inert PowerShell administrative command with a different switch; no encoded payload is present.",
+      "expected_reasons": [],
+      "text": "pwsh -ExecutionPolicy Bypass -Command Get-Date"
+    },
+    {
+      "id": "pwsh-file-argument-control",
+      "name": "wrapper.cmd",
+      "label": "benign",
+      "family": "encoded-command-control",
+      "split": "script-alias",
+      "provenance": "Authored inert command text where -e follows -File and is a script argument, not a pwsh host switch.",
+      "expected_reasons": [],
+      "text": "pwsh -File script.ps1 -e SQBuAHYAbwBrAGUALQBFAHgAcAByAGUAcwBzAGkAbwBuACAARABvAHcAbgBsAG8AYQBkAFMAdAByAGkAbgBnACAAaAB0AHQAcABzADoALwAvAGUAeABhAG0AcABsAGUALgBpAG4AdgBhAGwAaQBkAC8AYQA="
+    }
+  ]
+}

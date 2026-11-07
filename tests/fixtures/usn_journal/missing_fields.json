@@ -1,0 +1,22 @@
+{
+  "schema": "ironshield.usn-fixture.v1",
+  "checkpoint_before": {
+    "volume": "C:",
+    "journal_id": 987654321,
+    "first_usn": 800,
+    "lowest_valid_usn": 800,
+    "next_usn": 1600
+  },
+  "checkpoint_after": {
+    "volume": "C:",
+    "journal_id": 987654321,
+    "first_usn": 800,
+    "lowest_valid_usn": 800,
+    "next_usn": 1700
+  },
+  "records": [
+    {
+      "usn": 1650
+    }
+  ]
+}
