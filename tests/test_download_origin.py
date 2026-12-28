@@ -292,7 +292,7 @@ class DownloadOriginTests(unittest.TestCase):
         fixture_text = "\n".join(path.read_text(encoding="utf-8") for path in FIXTURES.iterdir())
         lowered = fixture_text.casefold()
         self.assertIn("example.test", lowered)
-        self.assertNotIn("c:\\users\\nath", lowered)
+        self.assertNotRegex(lowered, r"[\\/]users[\\/]")
         self.assertNotIn("bearer ", lowered)
         self.assertNotIn("api_key", lowered)
 

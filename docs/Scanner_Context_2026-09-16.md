@@ -20,7 +20,7 @@ Cache version 8 forces old findings to be rescanned under the revised policy. Ex
 
 ## Ordinary-use replay
 
-Both the source and rebuilt-package replays inspected exactly the same 25 individually selected files in `C:\Users\Nath\Downloads`. Every whole-file SHA-256 matched the original trial. Review warnings fell from **14 to 4**; **all 3 partial inspections remained**, with zero scan errors. The source run took 9.441 seconds; the packaged run took 26.618 seconds including a separate CLI startup for each file, so these are not comparable throughput benchmarks.
+Both the source and rebuilt-package replays inspected exactly the same 25 individually selected files in the Downloads folder (shown as `C:\Users\Example\Downloads`). Every whole-file SHA-256 matched the original trial. Review warnings fell from **14 to 4**; **all 3 partial inspections remained**, with zero scan errors. The source run took 9.441 seconds; the packaged run took 26.618 seconds including a separate CLI startup for each file, so these are not comparable throughput benchmarks.
 
 | Example | Before | After | Inspection after |
 | --- | ---: | ---: | --- |

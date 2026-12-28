@@ -198,8 +198,8 @@ class HealthCollectorFixtureTests(unittest.TestCase):
             path.read_text(encoding="utf-8")
             for path in sorted(FIXTURE_ROOT.glob("*.json"))
         ).casefold()
+        self.assertNotRegex(combined, r"[\\/]users[\\/]")
         for marker in (
-            r"\users\nath",
             "password",
             "bearer ",
             "api_key",

@@ -245,7 +245,7 @@ class DefenderOperationalEventProviderTests(unittest.TestCase):
     def test_fixture_corpus_contains_no_real_user_path_or_secret_markers(self) -> None:
         combined = "\n".join(path.read_text(encoding="utf-8") for path in FIXTURES.glob("*.xml"))
 
-        self.assertNotIn("C:\\Users\\Nath", combined)
+        self.assertNotRegex(combined, r"(?i)[\\/]users[\\/]")
         self.assertNotIn("Bearer ", combined)
         self.assertNotIn("api_key", combined.casefold())
         self.assertIn("example.invalid", combined)

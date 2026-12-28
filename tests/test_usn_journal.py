@@ -273,7 +273,7 @@ class UsnJournalTests(unittest.TestCase):
     def test_fixture_corpus_is_sanitized(self) -> None:
         combined = "\n".join(path.read_text(encoding="utf-8") for path in FIXTURES.glob("*.json"))
 
-        self.assertNotIn("C:\\Users\\Nath", combined)
+        self.assertNotRegex(combined, r"(?i)[\\/]users[\\/]")
         self.assertNotIn("Bearer ", combined)
         self.assertNotIn("api_key", combined.casefold())
         self.assertIn("C:\\\\Lab", combined)
